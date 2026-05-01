@@ -1,0 +1,2 @@
+# GenAI_CapstoneProject_KnowledgeSystemAI
+GenAI Training Capstone Project
